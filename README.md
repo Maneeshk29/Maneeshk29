@@ -1,8 +1,8 @@
-<h1 align="center">Hi 👋, I'm Maneeshkumar Lillyprabhu</h1>
+<h1 align="center">Hi 👋 , I'm Maneeshkumar Lillyprabhu</h1>
 <h3 align="center">Student Entrepreneur building AI tools for students, businesses, and nonprofits</h3>
 
 <p align="center">
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=F75C7E&center=true&vCenter=true&width=435&lines=CS%20%26%20Business" alt="Typing SVG" /></a>
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=F75C7E&center=true&vCenter=true&width=435&lines=CS+%26+Business;AI+Startup+Founder;Student+Entrepreneur;Data+Engineer;SaaS+Agency+Owner;Business+Intelligence+Intern" alt="Typing SVG" /></a>
 </p>
 
 ## 🧑‍💻 About Me
