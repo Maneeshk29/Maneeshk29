@@ -21,7 +21,6 @@ I’m a student entrepreneur studying Computer Science with a focus in Data Scie
 
 <p align="left">
 <a href="https://linkedin.com/in/www.linkedin.com/in/maneesh-k29" target="blank"><img align="center" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="linkedin" /></a>
-<a href="https://maneesh-lillyprabhu-personal-site-d5d8766b-koqc1symv.vercel.app/" target="blank"><img align="center" src="https://img.shields.io/badge/Website-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="website" /></a>
 </p>
 
 ## 💻 Tech Stack
