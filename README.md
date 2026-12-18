@@ -5,7 +5,7 @@
 
 <p align="center">
   <a href="https://github.com/Maneeshk29">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=620&lines=CS+%26+Business;AI+Startup+Founder;Student+Entrepreneur;Data+Engineer;SaaS+Agency+Owner;Business+Intelligence+Intern" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=620&lines=2x+Startup+Founder;CS+%26+Business;AI+Startup+Founder;Student+Entrepreneur;Data+Engineer;SaaS+Agency+Owner;Business+Intelligence+Intern" alt="Typing SVG" />
   </a>
 </p>
 
@@ -284,5 +284,6 @@ const maneesh = {
 
 <!-- ✦ Earth footer (assets/footer.svg) ✦ -->
 <p align="center">
-  <img src="assets/footer.svg" width="100%" alt="Earth rising" />
+  <img src="assets/footer.svg" width="100%" alt="Earth from orbit over the Gulf of Mexico" />
 </p>
+<p align="center"><sub>Earth rendered from <a href="https://www.solarsystemscope.com/textures/">Solar System Scope</a> 8K maps (CC BY 4.0), based on NASA imagery</sub></p>

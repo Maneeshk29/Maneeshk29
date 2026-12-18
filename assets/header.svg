@@ -1387,7 +1387,7 @@
 <g class="orbit"><circle cx="1180" cy="92" r="6" fill="url(#moon)"/></g>
 <!-- text -->
 <text x="600" y="175" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="50" font-weight="700" letter-spacing="2" fill="#F5F3FF" filter="url(#txtglow)">Maneeshkumar Lillyprabhu</text>
-<text x="600" y="222" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="19" font-weight="600" letter-spacing="7" fill="#A5B4FC">STUDENT ENTREPRENEUR  ✦  AI  ✦  DATA  ✦  SAAS</text>
+<text x="600" y="222" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="17" font-weight="600" letter-spacing="5" fill="#A5B4FC">2X STARTUP FOUNDER  ✦  STUDENT ENTREPRENEUR  ✦  AI  ✦  DATA  ✦  SAAS</text>
 <text x="600" y="262" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="15" letter-spacing="2" fill="#7DD3FC" opacity=".85">UT San Antonio · Computer Science · Data Science + Business</text>
 </g>
 </svg>
