@@ -88,19 +88,29 @@ const maneesh = {
 
 <table>
 <tr>
-<td align="center" width="25%">
+<td align="center" width="33%">
 <img src="https://img.shields.io/badge/✦%20IN%20ORBIT-0A0B14?style=flat-square&labelColor=6D28D9&color=0EA5E9" /><br/><br/>
 <b>⚡ Quickeer</b>
 </td>
-<td align="center" width="25%">
+<td align="center" width="33%">
 <img src="https://img.shields.io/badge/✦%20IN%20ORBIT-0A0B14?style=flat-square&labelColor=6D28D9&color=0EA5E9" /><br/><br/>
 <b>⛪ Shepherd</b>
 </td>
-<td align="center" width="25%">
+<td align="center" width="33%">
 <img src="https://img.shields.io/badge/✦%20IN%20ORBIT-0A0B14?style=flat-square&labelColor=6D28D9&color=0EA5E9" /><br/><br/>
 <b>🛂 Visa Sponsor IQ</b>
 </td>
-<td align="center" width="25%">
+</tr>
+<tr>
+<td align="center" width="33%">
+<img src="https://img.shields.io/badge/✦%20IN%20ORBIT-0A0B14?style=flat-square&labelColor=6D28D9&color=0EA5E9" /><br/><br/>
+<b>🔬 LabOpen</b>
+</td>
+<td align="center" width="33%">
+<img src="https://img.shields.io/badge/✦%20IN%20ORBIT-0A0B14?style=flat-square&labelColor=6D28D9&color=0EA5E9" /><br/><br/>
+<b>🌊 Float</b>
+</td>
+<td align="center" width="33%">
 <img src="https://img.shields.io/badge/✦%20IN%20ORBIT-0A0B14?style=flat-square&labelColor=6D28D9&color=0EA5E9" /><br/><br/>
 <b>🧠 AI-Powered Engines / Software</b>
 </td>
