@@ -2,7 +2,7 @@ name: Galaxy commit blocks
 
 on:
   schedule:
-    - cron: "0 */12 * * *"
+    - cron: "17 * * * *"
   workflow_dispatch:
   push:
     branches: [main]
