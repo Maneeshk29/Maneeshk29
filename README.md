@@ -78,6 +78,10 @@ const maneesh = {
 ## 🏆 `dell_datathon_winning_project`
 
 <p align="center">
+  <img src="https://img.shields.io/badge/Dell%20Datathon-Winner-0A0B14?style=for-the-badge&logo=dell&logoColor=FFFFFF&labelColor=007DB8" alt="Dell Datathon Winner" />
+</p>
+
+<p align="center">
   <a href="https://float-inky-alpha.vercel.app"><img src="assets/cards/float-featured.svg" width="100%" alt="Float: flood safety for Greater Houston" /></a>
 </p>
 <p align="center">
