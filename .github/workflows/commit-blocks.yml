@@ -25,7 +25,9 @@ jobs:
             dist/galaxy-commits.svg?palette=github-dark&color_snake=#7DD3FC&color_dots=#0B0D2E,#2E1065,#5B21B6,#8B5CF6,#C4B5FD
 
       - name: Draw galaxy stats card (private contributions included)
-        run: python3 .github/scripts/galaxy_stats.py dist/galaxy-stats.svg
+        run: |
+          python3 .github/scripts/galaxy_stats.py "$RUNNER_TEMP/galaxy-stats.svg"
+          sudo cp "$RUNNER_TEMP/galaxy-stats.svg" dist/galaxy-stats.svg
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GH_USER: ${{ github.repository_owner }}
