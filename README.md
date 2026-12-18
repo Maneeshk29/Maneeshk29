@@ -5,7 +5,7 @@
 
 <p align="center">
   <a href="https://github.com/Maneeshk29">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=620&lines=2x+Startup+Founder;CS+%26+Business;AI+Startup+Founder;Student+Entrepreneur;Data+Engineer;SaaS+Agency+Owner;Business+Intelligence+Intern" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=620&lines=2x+Startup+Founder;GTM+At+Clay;CS+%26+Business;AI+Startup+Founder;Student+Entrepreneur;Data+Engineer;SaaS+Agency+Owner;Business+Intelligence+Intern" alt="Typing SVG" />
   </a>
 </p>
 
