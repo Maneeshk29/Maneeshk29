@@ -152,7 +152,7 @@ const maneesh = {
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Maneeshk29&background=05060B&border=6D28D9&ring=A78BFA&fire=38BDF8&currStreakNum=E0E7FF&sideNums=E0E7FF&currStreakLabel=A78BFA&sideLabels=7DD3FC&dates=94A3B8&stroke=1E1B4B" alt="GitHub Streak" />
+  <img src="https://raw.githubusercontent.com/Maneeshk29/Maneeshk29/output/galaxy-stats.svg" width="100%" alt="Contribution stats" />
 </p>
 
 ## 🪐 `tech_stack`

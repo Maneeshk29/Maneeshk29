@@ -15,12 +15,20 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
+      - uses: actions/checkout@v4
+
       - name: Draw contribution grid with a comet
         uses: Platane/snk@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
             dist/galaxy-commits.svg?palette=github-dark&color_snake=#7DD3FC&color_dots=#0B0D2E,#2E1065,#5B21B6,#8B5CF6,#C4B5FD
+
+      - name: Draw galaxy stats card (private contributions included)
+        run: python3 .github/scripts/galaxy_stats.py dist/galaxy-stats.svg
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_USER: ${{ github.repository_owner }}
 
       - name: Publish to the output branch
         uses: crazy-max/ghaction-github-pages@v4
