@@ -93,15 +93,15 @@ def render(s, today):
 <defs>
 <clipPath id="c"><rect x="1" y="1" width="{W-2}" height="{H-2}" rx="24"/></clipPath>
 <filter id="b" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="45"/></filter>
-<filter id="g" x="-30%" y="-60%" width="160%" height="220%"><feGaussianBlur stdDeviation="5" result="x"/><feMerge><feMergeNode in="x"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<filter id="g" x="-30%" y="-60%" width="160%" height="220%"><feGaussianBlur stdDeviation="3" result="x"/><feComponentTransfer in="x" result="y"><feFuncA type="linear" slope=".4"/></feComponentTransfer><feMerge><feMergeNode in="y"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
 <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".1"/><stop offset=".5" stop-color="#fff" stop-opacity=".03"/><stop offset="1" stop-color="#fff" stop-opacity=".02"/></linearGradient>
 <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".5"/><stop offset=".4" stop-color="#fff" stop-opacity=".1"/><stop offset="1" stop-color="#fff" stop-opacity=".25"/></linearGradient>
 <linearGradient id="shine" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".2"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
 </defs>
 <g clip-path="url(#c)">
 <rect width="{W}" height="{H}" fill="#05060B"/>
-<circle cx="120" cy="20" r="120" fill="#6D28D9" opacity=".45" filter="url(#b)"/>
-<circle cx="{W-110}" cy="{H}" r="120" fill="#0EA5E9" opacity=".35" filter="url(#b)"/>
+<circle cx="120" cy="20" r="120" fill="#6D28D9" opacity=".34" filter="url(#b)"/>
+<circle cx="{W-110}" cy="{H}" r="120" fill="#0EA5E9" opacity=".26" filter="url(#b)"/>
 <circle cx="{W/2:.0f}" cy="{H+40}" r="90" fill="#DB2777" opacity=".18" filter="url(#b)"/>
 {stars}
 <rect width="{W}" height="{H}" fill="url(#glass)"/>
