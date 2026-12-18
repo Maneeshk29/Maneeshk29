@@ -75,7 +75,7 @@ const maneesh = {
 
 <p align="center"><img src="assets/divider.svg" width="100%" /></p>
 
-## 🌊 `featured_mission`
+## 🏆 `dell_datathon_winning_project`
 
 <p align="center">
   <a href="https://float-inky-alpha.vercel.app"><img src="assets/cards/float-featured.svg" width="100%" alt="Float: flood safety for Greater Houston" /></a>
